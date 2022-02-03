@@ -1,0 +1,1 @@
+[[images/bar-chart.png]]
